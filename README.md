@@ -1,16 +1,21 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" width="720" alt="SOTKAI — Weave the Future. Every Idea Connected.">
+</p>
 
-<!--
-**sotkai/sotkai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">AI · Software · Engineering</p>
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+SOTKAI is an independent developer identity exploring the intersection of software, engineering and artificial intelligence. The idea is simple: weave individual ideas into useful, connected systems.
+
+## Focus
+
+- AI-assisted tools and automation
+- Software and system design
+- Engineering and construction technology
+
+## Philosophy
+
+Structure. Precision. Simplicity.
+
+**Every idea connected.**
